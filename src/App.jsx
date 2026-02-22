@@ -3,6 +3,7 @@ import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react'
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from 'framer-motion';
 import { X, Instagram, Phone, MapPin } from 'lucide-react';
 import Lenis from 'lenis';
+import { Analytics } from '@vercel/analytics/react';
 
 // Components
 // import NoiseOverlay from './components/NoiseOverlay';
@@ -458,6 +459,7 @@ const App = () => {
             <Router>
                 <Layout />
             </Router>
+            <Analytics />
         </HouseProvider>
     );
 };
